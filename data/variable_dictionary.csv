@@ -1,0 +1,22 @@
+﻿promenna,popis,jednotka,zdroj,obdobi,chybejici,poznamka
+kraj_kod,"Kód kraje NUTS 3 (CZ010 až CZ080), klíč pro spojení dat",-,-,2019-2025,0,
+kraj_nazev,Zkrácený název kraje,-,-,-,0,
+rok,Rok,-,-,2019-2025,0,
+praha,"Příznak hl. m. Prahy (1 = Praha), pro analýzu s Prahou a bez ní",0/1,odvozeno,2019-2025,0,
+cena_m2,Průměrná kupní cena bytu (data ČÚZK),Kč/m2,"ČSÚ, veřejná databáze, CEN14A",2019-2025,0,
+mzda,"Průměrná hrubá měsíční mzda, přepočtené osoby",Kč,"ČSÚ, veřejná databáze, MZDD917",2019-2025,0,
+dostupnost,Dostupnost bydlení = (cena_m2 x 70) / (mzda x 12): počet ročních mezd na byt o 70 m2,roky,odvozeno,2019-2025,0,
+nezam,Podíl nezaměstnaných osob ve věku 15-64 let (stav k 31. 12.),%,"MPSV, ČSÚ (Tab. 05.08)",2019-2025,0,
+obyv,Počet obyvatel k 31. 12.,osoby,"ČSÚ, Ukazatele po krajích",2019-2025,0," | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
+saldo_stehov,Přírůstek (úbytek) obyvatel stěhováním na 1 000 obyvatel středního stavu,promile,"ČSÚ, Ukazatele po krajích",2019-2025,0," | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
+podil_cizincu,Podíl cizinců na obyvatelstvu (stav k 31. 12.),%,"ČSÚ, Ukazatele po krajích",2019-2025,0," | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
+plocha_km2,Rozloha kraje k 31. 12. 2025,km2,ČSÚ,konstanta,0,
+hustota,Hustota zalidnění = obyv / plocha_km2,osoby/km2,odvozeno,2019-2025,0,
+zahaj_byty,Zahájené byty celkem,byty,"ČSÚ, Bytová výstavba (Tab. J.2/M.2)",viz poznámka,0,"2019-2025, úplné"
+dokonc_byty,Dokončené byty celkem,byty,"ČSÚ, Bytová výstavba (Tab. J.2/M.2)",viz poznámka,0,"2019-2025, úplné"
+vystavba_1000,Dokončené byty na 1 000 obyvatel,byty/1000 obyv.,odvozeno,viz poznámka,0,"2019-2025, úplné | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
+zahaj_1000,Zahájené byty na 1 000 obyvatel,byty/1000 obyv.,odvozeno,viz poznámka,0,"2019-2025, úplné | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
+prenocovani,Počet přenocování přes on-line platformy (celkem),přenocování,"ČSÚ, Data z on-line ubytovacích platforem",2025,84,
+prenoc_rezidenti,Přenocování rezidentů,přenocování,ČSÚ,2025,84,
+prenoc_nerezidenti,Přenocování nerezidentů,přenocování,ČSÚ,2025,84,
+prenoc_na_obyv,Přenocování na obyvatele = prenocovani / obyv,noci/obyv.,odvozeno,2025,84," | pozor: zlom v řadě 2021/2022 (sčítání lidu 2021, uprchlíci z Ukrajiny)"
